@@ -19,8 +19,9 @@ _TODO : enable the provision of profile data using different vertical grid (for 
 ### ***_FLUXES.xls
 
 This file is intended for sediment-water interface fluxes. 
-Station | Campaign |...
---------|----------|----
+
+Station | Campaign | 'VAR1' | 'VAR1'_ERR | ...
+--------|----------|----|----|----
 
 ### ***_STATION.xls
 

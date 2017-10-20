@@ -14,16 +14,15 @@ These files should [...structure... and ] contain at least the following columns
 
 # FLUX.xls
 
-Station | ...
---------|-----
-
+Station | Campaign | ...
+--------|-----|-----
 
 # STATION.xls
 
-* Station
-* Date
-* Lon
-* Lat 
-* ...
+Station | Date | Lon | Lat | ...
+--------|------|-----|-----|-----
 
 # MICRO.xls
+
+Station | Date | Lon | Lat | ...
+--------|------|-----|-----|-----

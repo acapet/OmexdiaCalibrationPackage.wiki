@@ -22,15 +22,19 @@ _TODO : enable the provision of profile data using different vertical grid (for 
 
 This file is intended for sediment-water interface fluxes. 
 
-Station | Campaign | 'VAR1' | 'VAR1'_ERR | ...
+Station | Campaigns | 'VAR1' | 'VAR1'_ERR | ...
 --------|----------|----|----|----
 
 ### ***_STATION.xls
 
-Station | Date | Lon | Lat | ...
---------|------|-----|-----|-----
+Station | Campaigns |Date | Lon | Lat | ...
+--------|-----------|-----|---|-----|-----
+
+In addition it can includes parameters values that are specific for each station : eg. upper porosity, accumulation rate, bottom water concentration (given as `bw_VAR1`), ...
 
 ### ***_MICRO.xls
+
+Intened for microprofiling data.. not used yed.
 
 Station | Date | Lon | Lat | ...
 --------|------|-----|-----|-----

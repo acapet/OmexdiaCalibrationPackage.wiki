@@ -9,20 +9,20 @@ In order to be understood by the tool box your data should be organized in four 
 
 These files should [...structure... and ] contain at least the following columns : 
 
-# PROFILES.xls
+### ***_PROFILES.xls
 
 
-# FLUX.xls
+### ***_FLUX.xls
 
 Station | Campaign | ...
 --------|-----|-----
 
-# STATION.xls
+### ***_STATION.xls
 
 Station | Date | Lon | Lat | ...
 --------|------|-----|-----|-----
 
-# MICRO.xls
+### ***_MICRO.xls
 
 Station | Date | Lon | Lat | ...
 --------|------|-----|-----|-----

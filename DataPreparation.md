@@ -1,6 +1,6 @@
 # Instruction for formatting your own data in order to use the tool box
 
-In order to be understood by the tool box your data should be organized in four .xls file, with favorite PREFIX : 
+In order to be understood by the tool box your data should be organized in four .xls file, using with favorite PREFIX : 
 
 * PREFIX_PROFILES.xls
 * PREFIX_FLUX.xls

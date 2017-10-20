@@ -11,10 +11,12 @@ These files should [...structure... and ] contain at least the following columns
 
 # PROFILES.xls
 
+
 # FLUX.xls
 
-* STATION
-* ...
+Station | ...
+--------|-----
+
 
 # STATION.xls
 

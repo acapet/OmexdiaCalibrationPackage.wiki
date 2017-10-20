@@ -1,6 +1,6 @@
 # Instruction for formatting your own data in order to use the tool box
 
-In order to be understood by the tool box your data should be organized in four .xls file, using with favorite PREFIX instead of '***' (Examples files are given in the repository using the prefix "HAM") 
+In order to be understood by the tool box your data should be organized in four .xls file, using your favorite prefix instead of '***' (Examples files are given in the repository using the prefix "HAM") 
 
 ### ***_PROFILES.xls
 

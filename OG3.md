@@ -1,10 +1,17 @@
-This model is based on the original OMEXDIA model 
+This model is based on the original OMEXDIA model (Soetaert et al., 2006), but extended to consider
+
+* Silicate ( based on Van Cappelen et al. 2000)
+* Phosphate ( based on Slomp et al.  al. 1999)
+* Non-local bioirrigation ( based on Aller et al.  al. 1989)
 
 # Model Variables are 
 
-## Pore water Solutes in $\mathrm{mmol~m^{-3}~liquid})$
+### Pore water Solutes 
+
+in $mmol~m^{-3}~liquid}$
 
 Variable name | Description 
+------------ | -------------
 `O2`  | Oxygen 
 `NO3` | Nitrate + Nitrite 
 `NH3` | Ammonium 
@@ -13,9 +20,10 @@ Variable name | Description
 `SiO` | Silicate
 `ODU` | Oxygen Demanding Units ( sum of reduced species, e.g. typically Fe, Mn, H2S ) 
 
-## Solid phase in $\mathrm{mmol~m^{-3}~solid})$
+### Solid phase in $\mathrm{mmol~m^{-3}~solid})$
 
 Variable name | Description 
+------------ | -------------
 `FDET`  | Fast decaying organic carbon
 `SDET`  | Slow decaying organic carbon
 `SiDET` | Silicious detritus (Opal)
@@ -26,4 +34,12 @@ Variable name | Description
 
 # References
 
-Soetaert, Karline, Peter MJ Herman, and Jack J. Middelburg. "A model of early diagenetic processes from the shelf to abyssal depths." Geochimica et Cosmochimica Acta 60.6 (1996): 1019-1040.
+* Soetaert, Karline, Peter MJ Herman, and Jack J. Middelburg. "A model of early diagenetic processes from the shelf to abyssal depths." Geochimica et Cosmochimica Acta 60.6 (1996): 1019-1040.
+
+* Slomp, C. P., Malschaert, J. F. P., & Van Raaphorst, W. (1998). The role of adsorption in sediment‐water exchange of phosphate in North Sea continental margin sediments. Limnology and Oceanography, 43(5), 832-846.
+Chicago	
+
+* Van Cappellen, P., & Qiu, L. (1997). Biogenic silica dissolution in sediments of the Southern Ocean. II. Kinetics. Deep Sea Research Part II: Topical Studies in Oceanography, 44(5), 1129-1149.
+
+* Aller, R. C., & Aller, J. Y. (1998). The effect of biogenic irrigation intensity and solute exchange on diagenetic reaction rates in marine sediments. Journal of Marine Research, 56(4), 905-936.
+Chicago	

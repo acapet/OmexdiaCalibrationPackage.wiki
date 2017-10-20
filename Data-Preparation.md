@@ -22,8 +22,12 @@ _TODO : enable the provision of profile data using different vertical grid (for 
 
 This file is intended for sediment-water interface fluxes. 
 
-Station | Campaigns | 'VAR1' | 'VAR1'_ERR | ...
---------|----------|----|----|----
+Station | Campaigns | F'VAR1' | F'VAR1'_ERR | ...
+--------|-----------|---------|-------------|----
+
+`VAR1` should correspond to model variables or have a have an equivalent diagnostic function defined.
+Basically it is considered that those fluxes are obtained from incubation chambers, ie. they combine diffusive and bio-irrigation fluxes.
+
 
 ### ***_STATION.xls
 

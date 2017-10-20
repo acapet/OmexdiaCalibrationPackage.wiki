@@ -1,0 +1,13 @@
+Welcome to the OmexdiaCalibrationPackage wiki!
+
+This toolbox aims at the calibration of the diagenetic model OMXEDIA using user-specific datasets.
+The whole toolbox is build upon tools developed by K. Soetaert: mainly the `deSolve` and `FME` R apckage and the OMEXDIA model (Soetaert et al., 1996,  _Geochimica et Cosmochimica Acta 60.6_).
+
+You will find in this wiki : 
+* Function and script descriptions.
+* Description of the currently used OMEXDIA model.
+* Instruction for formatting your own data in order to the tool box.
+
+
+
+

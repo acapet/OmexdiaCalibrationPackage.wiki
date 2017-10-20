@@ -22,7 +22,7 @@ _TODO : enable the provision of profile data using different vertical grid (for 
 
 This file is intended for sediment-water interface fluxes. 
 
-Station | Campaigns | F'VAR1' | F'VAR1'_ERR | ...
+Station | Campaign | F'VAR1' | F'VAR1'_ERR | ...
 --------|-----------|---------|-------------|----
 
 `VAR1` should correspond to model variables or have a have an equivalent diagnostic function defined.
@@ -31,7 +31,7 @@ Basically it is considered that those fluxes are obtained from incubation chambe
 
 ### ***_STATION.xls
 
-Station | Campaigns |Date | Lon | Lat | ...
+Station | Campaign |Date | Lon | Lat | ...
 --------|-----------|-----|---|-----|-----
 
 In addition it can includes parameters values that are specific for each station : eg. upper porosity, accumulation rate, bottom water concentration (given as `bw_VAR1`), ...

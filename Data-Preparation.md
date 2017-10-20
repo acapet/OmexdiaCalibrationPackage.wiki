@@ -10,7 +10,9 @@ It should contain at least the following column.
 Station | Campaign | Top | Bottom | 'VAR1' | 'VAR1'_ERR | 'VAR2' |  'VAR2'_ERR...
 --------|----------|-----|--------|-----------|--------------|-----------|--
 
-It is considered that `VARIABLE` is an average value between `UpperDepth` and `LowerDepth`.
+Top and Bottom are each slice upper and lower depth (cm, positive below the interface).
+It is considered that `VAR1` is an average value between `Top` and `Bottom`.
+
 Any additional column is understood as a profile variable.
 If this variable does not directly coincide (in name, definition and units) to a model variable, then the user should add a model diagnostic function to the ***_DIAGS.R files, where correspondong diagnostics should be defined in terms of model variables (see examples).
 

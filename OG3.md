@@ -4,7 +4,7 @@ This model is based on the original OMEXDIA model (Soetaert et al., 2006), but e
 * Phosphate ( based on Slomp et al.  al. 1999)
 * Non-local bioirrigation ( based on Aller et al.  al. 1989)
 
-# Model Variables are 
+# Model Variables
 
 ### Pore water Solutes 
 

@@ -8,7 +8,7 @@ This model is based on the original OMEXDIA model (Soetaert et al., 2006), but e
 
 ### Pore water Solutes 
 
-in $mmol~m^{-3}~liquid}$
+in mmol/m3 of liquid.
 
 Variable name | Description 
 ------------ | -------------
@@ -20,7 +20,12 @@ Variable name | Description
 `SiO` | Silicate
 `ODU` | Oxygen Demanding Units ( sum of reduced species, e.g. typically Fe, Mn, H2S ) 
 
-### Solid phase in $\mathrm{mmol~m^{-3}~solid})$
+Fluxes at the sediment water interface are defined for each solute state variable.
+
+
+### Solid phase 
+
+in mmol/m3 of solid.
 
 Variable name | Description 
 ------------ | -------------
@@ -29,7 +34,6 @@ Variable name | Description
 `SiDET` | Silicious detritus (Opal)
 `FeP`   | Iron-bound phosphate
 `CaP`   | Authigenic phosphate (e.g. Apatite)
-
 
 
 # References

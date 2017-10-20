@@ -7,8 +7,8 @@ In order to be understood by the tool box your data should be organized in four 
 This file contains profiles for sliced cores, both solid and solute phases.
 It should contain at least the following column.
 
-Station | Campaign | UpperDepth | LowerDepth | VARIABLE1 |  VARIABLE2 | ...
---------|----------|------------|------------|-----------|------------|--
+Station | Campaign | UpperDepth | LowerDepth | VARIABLE1 | VARIABLE1_ERR | VARIABLE2 |  VARIABLE2_ERR...
+--------|----------|------------|------------|-----------|--------------|-----------|--
 
 It is considered that `VARIABLE` is an average value between `UpperDepth` and `LowerDepth`.
 Any additional column is understood as a profile variable.
@@ -18,9 +18,9 @@ _TODO : enable the provision of profile data using different vertical grid (for 
 
 ### ***_FLUXES.xls
 
-This file is intended for 
-Station | Campaign | ...
---------|-----|-----
+This file is intended for sediment-water interface fluxes. 
+Station | Campaign |...
+--------|----------|----
 
 ### ***_STATION.xls
 

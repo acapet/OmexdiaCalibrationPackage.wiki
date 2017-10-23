@@ -1,10 +1,10 @@
 # Instruction for formatting your own data in order to use the tool box
 
-In order to be understood by the tool box your data should be organized in four .xls file, using your favorite prefix instead of '***' (Examples files are given in the repository using the prefix "HAM") 
+In order to be understood by the tool box your data should be organized in one .xlsx file, using your favorite prefix instead of '***' (Example file is given in the repository using the prefix "HAM"). The .xlsx file should contain four sheets named and organized as the following.
 
-### ***_PROFILES.xls
+### Profiles
 
-This file contains profiles for sliced cores, both solid and solute phases.
+This sheet contains profiles for sliced cores, both solid and solute phases.
 It should contain at least the following column.
 
 Station | Campaign | Top | Bottom | 'VAR1' | 'VAR1'_ERR | 'VAR2' |  'VAR2'_ERR...
@@ -18,9 +18,9 @@ If this variable does not directly coincide (in name, definition and units) to a
 
 _TODO : enable the provision of profile data using different vertical grid (for instance stemming from rhizomes for soutes and sliced cores for the solid phase) _
 
-### ***_FLUXES.xls
+### FLUXES
 
-This file is intended for sediment-water interface fluxes. 
+This sheet is intended for sediment-water interface fluxes. 
 
 Station | Campaign | F'VAR1' | F'VAR1'_ERR | ...
 --------|-----------|---------|-------------|----
@@ -29,14 +29,14 @@ Station | Campaign | F'VAR1' | F'VAR1'_ERR | ...
 Basically it is considered that those fluxes are obtained from incubation chambers, ie. they combine diffusive and bio-irrigation fluxes.
 
 
-### ***_STATION.xls
+### Stations
 
 Station | Campaign |Date | Lon | Lat | ...
 --------|-----------|-----|---|-----|-----
 
 In addition it can includes parameters values that are specific for each station : eg. upper porosity, accumulation rate, bottom water concentration (given as `bw_VAR1`), ...
 
-### ***_MICRO.xls
+### Microprofiles
 
 Intened for microprofiling data.. not used yed.
 

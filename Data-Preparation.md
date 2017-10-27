@@ -1,6 +1,6 @@
 # Instruction for formatting your own data in order to use the tool box
 
-In order to be understood by the tool box your data should be organized in one ***.xlsx file, using your favorite prefix instead of '***' (Example file is given in the repository: HAMMOND_Data). The .xlsx file should contain four sheets named and organized as the following.
+In order to be understood by the tool box your data should be organized in one ***.xlsx file, using your favorite prefix instead of '***' (Example file is given in the repository: HAMMOND_Data.xlsx). The .xlsx file should contain four sheets named and organized as the following.
 
 ### Profiles
 

@@ -1,6 +1,7 @@
 # Instruction for formatting your own data in order to use the tool box
 
-In order to be understood by the tool box your data should be organized in one ***.xlsx file, using your favorite prefix instead of '***' (Example file is given in the repository: HAMMOND_Data.xlsx). The .xlsx file should contain four sheets named and organized as the following.
+In order to be understood by the tool box your data should be organized in one ***.xlsx file, using your favorite prefix instead of '***' (Example file is given in the repository: HAMMOND_Data.xlsx).
+The .xlsx file should contain four sheets named and organized as the following.
 
 ### Profiles
 
@@ -14,7 +15,7 @@ UpperDepth and LowerDepth define each slice (cm, positive below the interface).
 It is considered that `VAR1` is an average value between `UpperDepth` and `LowerDepth`.
 
 Any additional column is understood as a profile variable.
-If this variable does not directly coincide (in name, definition and units) to a model variable, then the user should add a model diagnostic function to the ***_DIAGS.R files, where corresponding diagnostics should be defined in terms of model variables (see examples).
+If this variable does not directly coincide (in name, definition and units) to a model variable, then the user should add a model diagnostic function at the end of the [UserDefinitions file](https://github.com/acapet/OmexdiaCalibrationPackage/wiki/User-Definitions-File), where corresponding diagnostics should be defined in terms of model variables (see examples).
 
 _TODO : enable the provision of profile data using different vertical grid (for instance stemming from rhizomes for soutes and sliced cores for the solid phase) _
 

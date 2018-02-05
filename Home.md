@@ -6,7 +6,7 @@ The whole toolbox is build upon tools developed by K. Soetaert: mainly the `deSo
 You will find in this wiki : 
 
 * Description of the currently used [OMEXDIA model](https://github.com/acapet/OmexdiaCalibrationPackage/wiki/OG3).
-* Instruction for [formatting your own data](https://github.com/acapet/OmexdiaCalibrationPackage/wiki/DataPreparation) in order to use the tool box.
+* Instruction for [formatting your own data](https://github.com/acapet/OmexdiaCalibrationPackage/wiki/Data-Preparation) in order to use the tool box.
 * Procedure to [launch the stepwise calibration](https://github.com/acapet/OmexdiaCalibrationPackage/wiki/Stepwise-Calibration)
 * [Functions and scripts description](https://github.com/acapet/OmexdiaCalibrationPackage/wiki/Functions-and-scripts).
 

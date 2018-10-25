@@ -1,4 +1,4 @@
-This model is based on the original OMEXDIA model (Soetaert et al., 2006), but extended to consider
+This model is based on the original OMEXDIA model (Soetaert et al., 2006), but has been extended to consider
 
 * Silicate ( based on Van Cappelen et al. 2000)
 * Phosphate ( based on Slomp et al.  al. 1999)

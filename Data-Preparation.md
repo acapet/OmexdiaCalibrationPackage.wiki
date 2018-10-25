@@ -17,8 +17,10 @@ It is considered that `VAR1` is an average value between `UpperDepth` and `Lower
 Any additional column is understood as a profile variable.
 If this variable does not directly coincide (in name, definition and units) to a model variable, then the user should add a model diagnostic function at the end of the [UserDefinitions file](https://github.com/acapet/OmexdiaCalibrationPackage/wiki/User-Definitions-File), where corresponding diagnostics should be defined in terms of model variables (see examples).
 
-_TODO : enable the provision of profile data using different vertical grid (for instance stemming from rhizomes for soutes and sliced cores for the solid phase) _
+Variables obtained for different vertical slicing schemes can be included in additional rows, the system accepts empty cells. 
 
+In addition, it is possible to include here vertical profiles of Porosity, using the variable name 'Porosity'.
+There are also other means to characterize porosity. 
 ### FLUXES
 
 This sheet is intended for sediment-water interface fluxes. 
